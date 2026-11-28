@@ -1,0 +1,12 @@
+{
+  "asset_id": 806425390,
+  "kind": "source",
+  "name": "native-input.bin",
+  "release_id": 461946388,
+  "repository": "kanarskianton1/SortAI-Photo-Releases",
+  "schema": 1,
+  "sha256": "5b2626c1e013ae507579cb6ab878bb26f2e7e57b2df02dc4de85c59a15ee4b03",
+  "size": 2402830,
+  "tag": "relay-input-macos-3932_retry1-bb2d948a1284",
+  "target_commitish": "569bf37a27a2e6b5710c31fe7a734ee094850c0a"
+}
