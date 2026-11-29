@@ -1,0 +1,12 @@
+{
+  "asset_id": 806476662,
+  "kind": "source",
+  "name": "native-input.bin",
+  "release_id": 461957164,
+  "repository": "kanarskianton1/SortAI-Photo-Releases",
+  "schema": 1,
+  "sha256": "bfdff0b173af4dbe812563f6dae9474a769b44064fe8201d7e214aac22bfd160",
+  "size": 2415379,
+  "tag": "gallery-probe-input-874b863a2511",
+  "target_commitish": "569bf37a27a2e6b5710c31fe7a734ee094850c0a"
+}
