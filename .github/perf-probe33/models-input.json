@@ -1,0 +1,12 @@
+{
+  "asset_id": 793407261,
+  "kind": "models",
+  "name": "SortAI-Build-Models.zip",
+  "release_id": 458723516,
+  "repository": "kanarskianton1/SortAI-Photo-Releases",
+  "schema": 1,
+  "sha256": "c5122ff22f006f6aa19f1afe7cbc1a115ea13c05eb858705e6c582acddbe837e",
+  "size": 395804317,
+  "tag": "native-model-cache-c5122ff22f006f6a",
+  "target_commitish": "569bf37a27a2e6b5710c31fe7a734ee094850c0a"
+}
